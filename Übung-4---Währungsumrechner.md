@@ -1,0 +1,93 @@
+Aufgabe 1 - Wechselkurs abfragen
+
+Schreiben Sie eine App "CurrencyConverter", welche als Parameter die Ausgangs- und Zielwährung, sowie den umzurechnenden Betrag entgegennimmt.
+
+Der Betrag soll mit Hilfe der Online-Api von http://www.freecurrencyconverterapi.com umgerechnet werden.
+
+Beispielaufruf:
+
+[http://www.freecurrencyconverterapi.com/api/v3/convert?q=EUR_USD&compact=y](http://www.freecurrencyconverterapi.com/api/v3/convert?q=EUR_USD&compact=y)
+
+**Beispielablauf der App**
+
+1. Frage den Nutzer nach den notwendigen Parameter
+
+2. Lade den aktuellen Wechselkurs runter
+
+3. Rechne den eingegeben Wert um
+
+4. Ermögliche dem Nutzer weitere Umrechnungen
+
+**Hinweise**
+
+* Die Api liefert lediglich den aktuellen Wechselkurs
+
+* Nützliche Java-Klassen:
+
+    * java.io.BufferedReader;
+
+    * java.io.InputStream;
+
+    * java.io.InputStreamReader;
+
+    * java.net.URL;
+
+# Aufgabe 2 - Verfügbare Währungen
+
+Stelle eine Methode bereit, mit der sich der Nutzer alle verfügbaren Währungen anzeigen lassen kann. 
+
+Validiere die eingegebenen Werte des Nutzers.
+
+**Hinweise**
+
+* http://www.freecurrencyconverterapi.com/api/v3/currencies
+
+* Erst Zusatzaufgabe 1 lösen könnte helfen
+
+# Aufgabe 3 - Caching
+
+Da die API die Wechselkurse nicht ständig aktualisiert macht es Sinn die abgerufenen Werte lokal zwischenzuspeichern.
+
+Erweitere die Anwendung so, dass der aktuelle Umrechnungskurs in einer Datei abgespeichert wird. Diese Datei soll höchstens alle 30 Minuten aktualisiert werden.
+
+Der Wechselkurs von Euro zu Dollar könnte z.B. in einer Datei "EUR_USD.txt" abgelegt sein.
+
+**Hinweise**
+
+* java.io.File
+
+* System.getProperty("java.io.tmpdir")
+
+* Schreibe dir zum Test ein App, welche den Cache leert
+
+# Aufgabe 4 - GUI Na, Endlich!
+
+Erweitere die App oder schreibe eine neue App, welche dem Nutzer eine einfache graphische Oberfläche zur Währungsumrechnung bietet.
+
+Die Oberfläche soll:
+
+* 1 Auswahlfeld für die Ausgangswährung haben
+
+* 1 Auswahlfeld für die Zielwährung haben
+
+* 1 Textfeld für den Geldbetrag haben
+
+* Den aktuellen Wechselkurs für 1 Geldeinheit anzeigen
+
+* Das Ergebnis für den eingetragenen Geldwert anzeigen
+
+* Wird in einem der drei Eingabefelder ein Wert geändert, soll das Ergebnis sofort aktualisiert werden
+
+* Die Auswahllisten sollen dynamisch aus den verfügbaren Werten der API zusammengestellt werden
+
+Optional:
+
+* Ein Aktualisieren-Knopf ermöglicht das Neuladen der verfügbaren Währungen und Kurse
+
+* Eine Tabelle zeigt alle aktuelle Werten an
+
+# Zusatzaufgabe - Bibliothek: Jackson
+
+Entwerfe für die APIs des Konverters eine Objektstruktur und nutze den Jackson-JSON-Parser, um die Ergebnisse direkt in Objekte umzuwandeln.
+
+https://github.com/FasterXML/jackson-core
