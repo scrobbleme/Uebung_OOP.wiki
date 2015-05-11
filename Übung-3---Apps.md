@@ -14,13 +14,9 @@ Gibt der Nutzer keine Parameter ein oder versucht eine App aufzurufen, die es ni
 Die Schnittstelle App:
 
     public interface App {
-
-	public String getName();
-
-	public String getDescription();
-
-	public void process(String[] args);
-
+        public String getName();
+        public String getDescription();
+        public void process(String[] args);
     }
 
 **Hinweise**
