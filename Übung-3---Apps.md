@@ -12,7 +12,7 @@ Gibt der Nutzer keine Parameter ein oder versucht eine App aufzurufen, die es ni
 
 Die Schnittstelle App:
 
-public interface App {
+    public interface App {
 
 	public String getName();
 
@@ -20,10 +20,9 @@ public interface App {
 
 	public void process(String[] args);
 
-}
+    }
 
-**
-Hinweise**
+**Hinweise**
 
 * Konstruktor, Abstrakte Klassen
 
