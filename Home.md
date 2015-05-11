@@ -1,1 +1,1 @@
-[[Übung 1 - Hello World|uebung-1]]
+[[Übung 1 - Hello World|Übung-1---Hello-World]]
