@@ -11,25 +11,17 @@ Beispielaufruf:
 **Beispielablauf der App**
 
 1. Frage den Nutzer nach den notwendigen Parameter
-
 2. Lade den aktuellen Wechselkurs runter
-
 3. Rechne den eingegeben Wert um
-
 4. Ermögliche dem Nutzer weitere Umrechnungen
 
 **Hinweise**
 
 * Die Api liefert lediglich den aktuellen Wechselkurs
-
 * Nützliche Java-Klassen:
-
     * java.io.BufferedReader;
-
     * java.io.InputStream;
-
     * java.io.InputStreamReader;
-
     * java.net.URL;
 
 # Aufgabe 2 - Verfügbare Währungen
@@ -41,7 +33,6 @@ Validiere die eingegebenen Werte des Nutzers.
 **Hinweise**
 
 * http://www.freecurrencyconverterapi.com/api/v3/currencies
-
 * Erst Zusatzaufgabe 1 lösen könnte helfen
 
 # Aufgabe 3 - Caching
@@ -55,9 +46,7 @@ Der Wechselkurs von Euro zu Dollar könnte z.B. in einer Datei "EUR_USD.txt" abg
 **Hinweise**
 
 * java.io.File
-
 * System.getProperty("java.io.tmpdir")
-
 * Schreibe dir zum Test ein App, welche den Cache leert
 
 # Aufgabe 4 - GUI Na, Endlich!
@@ -67,23 +56,16 @@ Erweitere die App oder schreibe eine neue App, welche dem Nutzer eine einfache g
 Die Oberfläche soll:
 
 * 1 Auswahlfeld für die Ausgangswährung haben
-
 * 1 Auswahlfeld für die Zielwährung haben
-
 * 1 Textfeld für den Geldbetrag haben
-
 * Den aktuellen Wechselkurs für 1 Geldeinheit anzeigen
-
 * Das Ergebnis für den eingetragenen Geldwert anzeigen
-
 * Wird in einem der drei Eingabefelder ein Wert geändert, soll das Ergebnis sofort aktualisiert werden
-
 * Die Auswahllisten sollen dynamisch aus den verfügbaren Werten der API zusammengestellt werden
 
 Optional:
 
-* Ein Aktualisieren-Knopf ermöglicht das Neuladen der verfügbaren Währungen und Kurse
-
+* Ein Aktualisierenknopf ermöglicht das Neuladen der verfügbaren Währungen und Kurse
 * Eine Tabelle zeigt alle aktuelle Werten an
 
 # Zusatzaufgabe - Bibliothek: Jackson
