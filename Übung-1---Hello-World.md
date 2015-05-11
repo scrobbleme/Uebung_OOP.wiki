@@ -1,8 +1,8 @@
-# Aufgabe 1 - Hello World
+### Aufgabe 1 - Hello World
 
 Schreibe ein Programm, welche “Hello World” auf der Kommandozeile ausgibt.
 
-# Aufgabe 2 - In and Out
+### Aufgabe 2 - In and Out
 
 Erweitere das Programm so, dass es die eingegebenen Parameter wieder ausgibt.
 
