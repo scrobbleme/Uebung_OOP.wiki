@@ -68,3 +68,4 @@ Schreibe eine App, welche die Fakultät eines eingebenen Werts ausrechnet
 
 Erweitere die App-Schnittstelle so, dass eine App auch über einen oder mehrere Aliase aufgerufen werden kann. Beispielsweise könnte ein Alias für die Addition das Plus-Symbol (+) sein. Die HelpApp könnte auch durch Eingabe des ? gestartet werden.
 
+![ubung 3 - apps-uml-diagramm](https://cloud.githubusercontent.com/assets/504835/7564565/406b9962-f7e8-11e4-9e6b-3466e8767cbe.gif)
