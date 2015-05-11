@@ -1,6 +1,6 @@
 # Aufgabe 1 - Als einzelne "Apps"
 
-siehe UML-Diagram in Datei **_Übung 3 - Apps-UML-Diagramm.gif_**
+siehe UML-Diagram in Datei **[Übung 3 - Apps-UML-Diagramm.gif](https://cloud.githubusercontent.com/assets/504835/7564565/406b9962-f7e8-11e4-9e6b-3466e8767cbe.gif)**
 
 Die Lösung des Problems soll durch eine Architektur gelöst werden, welche es erlaubt über eine gemeinsame Schnittstelle "App" weitere Anwendungen dem Hauptprogramm hinzuzufügen und diese mittels Kommadozeilen-Parameter aufzurufen.
 
