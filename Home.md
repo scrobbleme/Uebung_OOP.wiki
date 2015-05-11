@@ -1,1 +1,1 @@
-Welcome to the Uebung_OOP wiki!
+[[Übung 1 - Hello World|uebung-1]]
