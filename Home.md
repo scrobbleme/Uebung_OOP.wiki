@@ -4,4 +4,4 @@
 
 [[Übung 3 - Apps|Übung-3---Apps]]
 
-[[Übung 4 - App "Währungsumrechner"|Übung-4---App-Währungsumrechner]]
+[[Übung 4 - App "Währungsumrechner"|Übung-4---App-"Währungsumrechner"]]
