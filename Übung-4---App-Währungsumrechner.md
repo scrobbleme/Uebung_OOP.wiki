@@ -1,4 +1,4 @@
-Aufgabe 1 - Wechselkurs abfragen
+# Aufgabe 1 - Wechselkurs abfragen
 
 Schreiben Sie eine App "CurrencyConverter", welche als Parameter die Ausgangs- und Zielwährung, sowie den umzurechnenden Betrag entgegennimmt.
 

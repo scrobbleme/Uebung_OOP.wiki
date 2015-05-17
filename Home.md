@@ -1,7 +1,7 @@
-[[Ãœbung 1 - Hello World|Ãœbung-1---Hello-World]]
+[[Übung 1 - Hello World|Übung-1---Hello-World]]
 
-[[Ãœbung 2 - Grundrechenarten und AppStarter |Ãœbung-2---Grundrechenarten-und-AppStarter]]
+[[Übung 2 - Grundrechenarten und AppStarter |Übung-2---Grundrechenarten-und-AppStarter]]
 
-[[Ãœbung 3 - Apps|Ãœbung-3---Apps]]
+[[Übung 3 - Apps|Übung-3---Apps]]
 
-[[Ãœbung 4 - App "WÃ¤hrungsumrechner"|Ãœbung-4---App-WÃ¤hrungsumrechner]]
+[[Übung 4 - App "Währungsumrechner"|Übung-4---App-Währungsumrechner]]
