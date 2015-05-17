@@ -17,7 +17,11 @@
 * Java 8 Api: http://docs.oracle.com/javase/8/docs/api/index.html
 * "Java ist auch eine Insel": http://openbook.rheinwerk-verlag.de/javainsel/
 * DZone-Refcard zu Java Core: http://refcardz.dzone.com/refcardz/core-java
-* **Interactive Online-Einführung:** http://www.learnjavaonline.org
+* **Tutorials** 
+** http://www.learnjavaonline.org
+** http://codingbat.com/java
+** https://www.learneroo.com/subjects/6 (Registrierung notwendig)
+** http://docs.oracle.com/javase/tutorial/java/
 
 ## UML
 
