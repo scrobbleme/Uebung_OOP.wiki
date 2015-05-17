@@ -1,3 +1,5 @@
+# Übungen
+
 [[Übung 1 - Hello World|Übung-1---Hello-World]]
 
 [[Übung 2 - Grundrechenarten und AppStarter |Übung-2---Grundrechenarten-und-AppStarter]]
@@ -5,3 +7,46 @@
 [[Übung 3 - Apps|Übung-3---Apps]]
 
 [[Übung 4 - App "Währungsumrechner"|Übung-4---App-Währungsumrechner]]
+
+# Links
+
+## Quellen und Tutorials
+
+## Java
+
+* Java 8 Api: http://docs.oracle.com/javase/8/docs/api/index.html
+* "Java ist auch eine Insel": http://openbook.rheinwerk-verlag.de/javainsel/
+* DZone-Refcard zu Java Core: http://refcardz.dzone.com/refcardz/core-java
+* **Interactive Online-Einführung:** http://www.learnjavaonline.org
+
+## UML
+
+* UML-Notationsübersicht: http://www.oose.de/downloads/uml-2-Notationsuebersicht-oose.de.pdf
+
+## Sonstige
+
+* Programmieren interaktiv lernen
+** http://www.codecademy.com
+** https://www.codeschool.com
+ 
+
+## Eclipse
+
+* Eclipse IDE for Java Developers: http://www.eclipse.org/downloads/
+  * Easy Shell: http://www.eclipse.org/downloads/
+  * TM Terminal (für Windows): http://marketplace.eclipse.org/content/tm-terminal
+  * ObjectAid Class Diagram Editor: http://marketplace.eclipse.org/content/objectaid-uml-explorer (dann nur den kostenlosen Class Diagramm Editor)
+  
+(Hinweis: Im Netzlaufwerk liegt eine gepackte aktuelle Version von Eclipse)
+
+## Android
+
+* Android Studio + SDK: https://developer.android.com/sdk/index.html
+
+## Sonstiges
+
+* Git
+** Kurzer Onlinekurs: https://try.github.io/levels/1/challenges/1
+** http://git-scm.com
+** SourceTree (Windows, Mac): https://www.sourcetreeapp.com
+* Console2 (Windows): http://sourceforge.net/projects/console/ 
