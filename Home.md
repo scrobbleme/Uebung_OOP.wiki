@@ -23,6 +23,21 @@
 ** https://www.learneroo.com/subjects/6 (Registrierung notwendig)
 ** http://docs.oracle.com/javase/tutorial/java/
 
+### IDEs
+
+**IntelliJ IDEA**
+
+* https://www.jetbrains.com/idea/
+
+**Eclipse**
+
+* "Eclipse IDE for Java Developers": http://www.eclipse.org/downloads/
+  * Easy Shell: http://www.eclipse.org/downloads/
+  * TM Terminal (für Windows): http://marketplace.eclipse.org/content/tm-terminal
+  * ObjectAid Class Diagram Editor: http://marketplace.eclipse.org/content/objectaid-uml-explorer (dann nur den kostenlosen Class Diagramm Editor)
+  
+(Hinweis: Im Netzlaufwerk liegt eine gepackte Version von Eclipse)
+
 ## UML
 
 * UML-Notationsübersicht: http://www.oose.de/downloads/uml-2-Notationsuebersicht-oose.de.pdf
@@ -32,19 +47,6 @@
 * Programmieren interaktiv lernen
 ** http://www.codecademy.com
 ** https://www.codeschool.com
- 
-## IntelliJ IDEA
-
-* https://www.jetbrains.com/idea/
-
-## Eclipse
-
-* Eclipse IDE for Java Developers: http://www.eclipse.org/downloads/
-  * Easy Shell: http://www.eclipse.org/downloads/
-  * TM Terminal (für Windows): http://marketplace.eclipse.org/content/tm-terminal
-  * ObjectAid Class Diagram Editor: http://marketplace.eclipse.org/content/objectaid-uml-explorer (dann nur den kostenlosen Class Diagramm Editor)
-  
-(Hinweis: Im Netzlaufwerk liegt eine gepackte aktuelle Version von Eclipse)
 
 ## Android
 
