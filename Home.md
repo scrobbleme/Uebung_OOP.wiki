@@ -1,12 +1,12 @@
-# Übungen
+# Ãœbungen
 
-[[Übung 1 - Hello World|Übung-1---Hello-World]]
+[[Ãœbung 1 - Hello World|Ãœbung-1---Hello-World]]
 
-[[Übung 2 - Grundrechenarten und AppStarter |Übung-2---Grundrechenarten-und-AppStarter]]
+[[Ãœbung 2 - Grundrechenarten und AppStarter |Ãœbung-2---Grundrechenarten-und-AppStarter]]
 
-[[Übung 3 - Apps|Übung-3---Apps]]
+[[Ãœbung 3 - Apps|Ãœbung-3---Apps]]
 
-[[Übung 4 - App "Währungsumrechner"|Übung-4---App-Währungsumrechner]]
+[[Ãœbung 4 - App "WÃ¤hrungsumrechner"|Ãœbung-4---App-WÃ¤hrungsumrechner]]
 
 # Links
 
@@ -25,7 +25,7 @@
 
 ## UML
 
-* UML-Notationsübersicht: http://www.oose.de/downloads/uml-2-Notationsuebersicht-oose.de.pdf
+* UML-NotationsÃ¼bersicht: http://www.oose.de/downloads/uml-2-Notationsuebersicht-oose.de.pdf
 
 ## Sonstige
 
@@ -33,12 +33,15 @@
 ** http://www.codecademy.com
 ** https://www.codeschool.com
  
+## IntelliJ IDEA
+
+* https://www.jetbrains.com/idea/
 
 ## Eclipse
 
 * Eclipse IDE for Java Developers: http://www.eclipse.org/downloads/
   * Easy Shell: http://www.eclipse.org/downloads/
-  * TM Terminal (für Windows): http://marketplace.eclipse.org/content/tm-terminal
+  * TM Terminal (fÃ¼r Windows): http://marketplace.eclipse.org/content/tm-terminal
   * ObjectAid Class Diagram Editor: http://marketplace.eclipse.org/content/objectaid-uml-explorer (dann nur den kostenlosen Class Diagramm Editor)
   
 (Hinweis: Im Netzlaufwerk liegt eine gepackte aktuelle Version von Eclipse)
@@ -50,7 +53,7 @@
 ## Sonstiges
 
 * Git
-** Kurzer Onlinekurs: https://try.github.io/levels/1/challenges/1
-** http://git-scm.com
-** SourceTree (Windows, Mac): https://www.sourcetreeapp.com
+  * Kurzer Onlinekurs: https://try.github.io/levels/1/challenges/1
+  * http://git-scm.com
+  * SourceTree (Windows, Mac): https://www.sourcetreeapp.com
 * Console2 (Windows): http://sourceforge.net/projects/console/ 
