@@ -13,16 +13,14 @@ Beispielaufruf:
 1. Frage den Nutzer nach den notwendigen Parameter
 2. Lade den aktuellen Wechselkurs runter
 3. Rechne den eingegeben Wert um
-4. Ermögliche dem Nutzer weitere Umrechnungen
+4. (optional) Ermögliche dem Nutzer weitere Umrechnungen
 
 **Hinweise**
 
 * Die Api liefert lediglich den aktuellen Wechselkurs
 * Nützliche Java-Klassen:
-    * java.io.BufferedReader;
-    * java.io.InputStream;
-    * java.io.InputStreamReader;
-    * java.net.URL;
+  * java.util.Scanner
+  * java.net.URL
 
 # Aufgabe 2 - Verfügbare Währungen
 
