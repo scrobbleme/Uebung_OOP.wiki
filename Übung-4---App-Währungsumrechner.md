@@ -21,6 +21,7 @@ Beispielaufruf:
 * Nützliche Java-Klassen:
   * java.util.Scanner
   * java.net.URL
+  * http://stackoverflow.com/questions/4328711/read-url-to-string-in-few-lines-of-java-code
 
 # Aufgabe 2 - Verfügbare Währungen
 
