@@ -46,3 +46,12 @@ Die Lösung soll mit Enum „MathOperations“ gelöst werden
 * public enum MathOperations
 * Enums unterstützen ebenfalls Konstruktoren und abstrakte Methoden
 * java.util.function.BinaryOperator<T>
+
+
+### Aufgabe 4 - MathOperation als abstrakte Klasse
+
+Bilde die Grundrechenarten mit Hilfe einer abstrakten Klasse "MathOperation" ab, deren konkrete Implementierungen die einzelnen Grundrechnenarten darstellen. 
+
+### Aufgabe 5 - MathOperation mit Hilfe von BinaryOperator und Lambda-Ausdruck
+
+Nutze die Schnittstelle BinaryOperator aus Java 8, um die Implementierung der Grundrechenarten zu vereinfachen.
