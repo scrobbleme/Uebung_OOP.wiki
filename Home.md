@@ -18,10 +18,10 @@
 * "Java ist auch eine Insel": http://openbook.rheinwerk-verlag.de/javainsel/
 * DZone-Refcard zu Java Core: http://refcardz.dzone.com/refcardz/core-java
 * **Tutorials** 
-** http://www.learnjavaonline.org
-** http://codingbat.com/java
-** https://www.learneroo.com/subjects/6 (Registrierung notwendig)
-** http://docs.oracle.com/javase/tutorial/java/
+  * http://www.learnjavaonline.org
+  * http://codingbat.com/java
+  * https://www.learneroo.com/subjects/6 (Registrierung notwendig)
+  * http://docs.oracle.com/javase/tutorial/java/
 
 ### IDEs
 
