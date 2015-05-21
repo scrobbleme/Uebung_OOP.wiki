@@ -12,8 +12,14 @@
 
 ## Proxy
 
+Am Anfand der main-Methode
+
     System.setProperty("http.proxyHost", "192.168.2.4");
     System.setProperty("http.proxyPort", "3128");
+
+oder als Parameter beim Programmstart:
+
+   java -Dhttp.proxyHost=192.168.2.4 -Dhttp.proxyPort=3128 AppStarter
 
 # Links
 
