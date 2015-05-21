@@ -48,9 +48,9 @@ Der Wechselkurs von Euro zu Dollar könnte z.B. in einer Datei "EUR_USD.txt" abg
 
 **Hinweise**
 
-* java.io.File
 * System.getProperty("java.io.tmpdir")
 * java.io.PrintWriter
+* Scanner
 * Schreibe dir zum Test ein App, welche den Cache leert
 
 # Aufgabe 4 - GUI Na, Endlich!
