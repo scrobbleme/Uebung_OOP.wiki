@@ -1,6 +1,6 @@
 # Aufgabe 1 - Wechselkurs abfragen
 
-**Achtung:** Siehe [Proxy-Konfiguration]() auf der Startseite.
+**Achtung:** Siehe [Proxy-Konfiguration](https://github.com/scrobbleme/Uebung_OOP/wiki) auf der Startseite.
 
 Schreiben Sie eine App "CurrencyConverter", welche als Parameter die Ausgangs- und Zielwährung, sowie den umzurechnenden Betrag entgegennimmt.
 
