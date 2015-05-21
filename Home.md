@@ -45,8 +45,8 @@
 ## Sonstige
 
 * Programmieren interaktiv lernen
-** http://www.codecademy.com
-** https://www.codeschool.com
+  * http://www.codecademy.com
+  * https://www.codeschool.com
 
 ## Android
 
