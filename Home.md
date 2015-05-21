@@ -8,6 +8,13 @@
 
 [[Übung 4 - App "Währungsumrechner"|Übung-4---App-Währungsumrechner]]
 
+# Konfiguration
+
+## Proxy
+
+    System.setProperty("http.proxyHost", "192.168.2.4");
+    System.setProperty("http.proxyPort", "8123");
+
 # Links
 
 ## Quellen und Tutorials
