@@ -1,5 +1,7 @@
 # Aufgabe 1 - Wechselkurs abfragen
 
+**Achtung:** Siehe [Proxy-Konfiguration](wiki) auf der Startseite.
+
 Schreiben Sie eine App "CurrencyConverter", welche als Parameter die Ausgangs- und Zielwährung, sowie den umzurechnenden Betrag entgegennimmt.
 
 Der Betrag soll mit Hilfe der Online-Api von http://www.freecurrencyconverterapi.com umgerechnet werden.
