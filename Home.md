@@ -13,7 +13,7 @@
 ## Proxy
 
     System.setProperty("http.proxyHost", "192.168.2.4");
-    System.setProperty("http.proxyPort", "8123");
+    System.setProperty("http.proxyPort", "3128");
 
 # Links
 
