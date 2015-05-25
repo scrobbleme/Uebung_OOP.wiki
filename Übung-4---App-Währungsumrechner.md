@@ -77,3 +77,5 @@ Optional:
 Entwerfe für die APIs des Konverters eine Objektstruktur und nutze den Jackson-JSON-Parser, um die Ergebnisse direkt in Objekte umzuwandeln.
 
 https://github.com/FasterXML/jackson-core
+
+**Hinweis** Benötige Bibliothen liegen in der Lösung im Ordner "libs" 
