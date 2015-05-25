@@ -40,11 +40,15 @@ Validiere die eingegebenen Werte des Nutzers.
 
 # Aufgabe 3 - Caching
 
-Da die API die Wechselkurse nicht ständig aktualisiert macht es Sinn die abgerufenen Werte lokal zwischenzuspeichern.
+Da die API die Wechselkurse nicht ständig aktualisiert und um die Serverkapazitäten zu schonen, macht es Sinn die abgerufenen Werte lokal zwischenzuspeichern.
 
-Erweitere die Anwendung so, dass der aktuelle Umrechnungskurs in einer Datei abgespeichert wird. Diese Datei soll höchstens alle 30 Minuten aktualisiert werden.
+Schreibe eine weitere App, welche den aktuellen Umrechnungskurs in einer Datei abgespeichert. Diese Datei soll höchstens alle 30 Minuten aktualisiert werden.
 
-Der Wechselkurs von Euro zu Dollar könnte z.B. in einer Datei "EUR_USD.txt" abgelegt sein.
+Der Wechselkurs von Euro zu Dollar kann z.B. in einer Datei "EUR_USD.txt" abgelegt sein.
+
+Erweitere die ursprüngliche App so, dass das Abfragen der Werte, sowie das Runterladen aus dem Internet nicht erneut implementiert werden muss.
+
+![diagram](https://cloud.githubusercontent.com/assets/504835/7799984/8fa4fc90-030e-11e5-9312-452d368fbeea.png)
 
 **Hinweise**
 
