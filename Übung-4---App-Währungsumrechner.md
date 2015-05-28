@@ -61,6 +61,8 @@ Erweitere die ursprüngliche App so, dass das Abfragen der Werte, sowie das Runt
 
 Erweitere die App oder schreibe eine neue App, welche dem Nutzer eine einfache graphische Oberfläche zur Währungsumrechnung bietet.
 
+![2015-05-28 13_37_43-currencyconverter](https://cloud.githubusercontent.com/assets/504835/7859201/f896a500-053e-11e5-8332-dbbc888465bf.png)
+
 Die Oberfläche soll:
 
 * 1 Auswahlfeld für die Ausgangswährung haben
