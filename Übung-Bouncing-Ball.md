@@ -9,7 +9,7 @@ Vorschläge Algorithmen:
 * Ball gleitet in einer einfachen Simulation zum Boden
 * Ball "hüpft" solange bis er liegt
 
-# Erweiterungsmöglichkeiten
+## Erweiterungsmöglichkeiten
 
 * Es gibt die Möglichkeit die Farbe, den Radius des Balls und beliebig weitere Umgebungsparameter während der laufenden Anwendung zu ändern.
 * Es wird Sound abgespielt, wenn der Ball z.B. prallt
