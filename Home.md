@@ -8,7 +8,7 @@
 
 [[Übung 4 - App "Währungsumrechner"|Übung-4---App-Währungsumrechner]]
 
-[[Übung 5 - Unit Tests mit JUnit|Übubngbung-5---Unit-Tests]]
+[[Übung 5 - Unit Tests mit JUnit|Übung-5---Unit-Tests]]
 
 # Konfiguration
 
