@@ -10,6 +10,8 @@
 
 [[Übung 5 - Unit Tests mit JUnit|Übung-5---Unit-Tests]]
 
+[[Vorlesung 1 - Quelltext zu Klassendiagramm|Vorlesung_CODE2UML_Produkt]]
+
 # Konfiguration
 
 ## Proxy
