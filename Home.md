@@ -12,6 +12,8 @@
 
 [[Vorlesung 1 - Quelltext zu Klassendiagramm|Vorlesung_CODE2UML_Produkt]]
 
+[[Vorlesung 2 - Test ob Array sortiert ist|Vorlesung_Sortiertes_Array]]
+
 # Konfiguration
 
 ## Proxy

@@ -1,0 +1,1 @@
+Entwerfen Sie aus dem [gegebenenen Quelltext](https://github.com/scrobbleme/Uebung_OOP/tree/master/src/oop/vorlesung/source2uml)  ein Klassendiagramm.
