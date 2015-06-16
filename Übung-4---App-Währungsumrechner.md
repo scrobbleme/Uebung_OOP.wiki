@@ -6,6 +6,10 @@
 
 Schreiben Sie eine App "CurrencyConverter", welche als Parameter die Ausgangs- und Zielwährung, sowie den umzurechnenden Betrag entgegennimmt.
 
+>
+> **Achtung:** Die freecurrencyconverterapi.com API steht nicht mehr länger kostenlos zur Verfügung. Wir suchen nach Alternativen.
+>
+
 Der Betrag soll mit Hilfe der Online-Api von http://www.freecurrencyconverterapi.com umgerechnet werden.
 
 Beispielaufruf:
