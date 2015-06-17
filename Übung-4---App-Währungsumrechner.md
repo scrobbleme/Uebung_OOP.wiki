@@ -44,7 +44,6 @@ Validiere die eingegebenen Werte des Nutzers.
 
 **Hinweise**
 
-* ~~http://www.freecurrencyconverterapi.com/api/v3/currencies~~
 * http://freecurrencyrates.com/api/action.php?do=clist&lan=de
 * Erst Zusatzaufgabe 1 lösen könnte helfen
 
