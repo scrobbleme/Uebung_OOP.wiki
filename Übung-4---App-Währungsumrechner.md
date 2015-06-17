@@ -10,11 +10,15 @@ Schreiben Sie eine App "CurrencyConverter", welche als Parameter die Ausgangs- u
 > **Achtung:** Die freecurrencyconverterapi.com API steht nicht mehr länger kostenlos zur Verfügung. Wir suchen nach Alternativen.
 >
 
-Der Betrag soll mit Hilfe der Online-Api von http://www.freecurrencyconverterapi.com umgerechnet werden.
+Der Betrag soll mit Hilfe der Online-Api von ~~http://www.freecurrencyconverterapi.com~~ umgerechnet werden.
 
+**Neue API**:
+
+http://freecurrencyrates.com
 Beispielaufruf:
 
-[http://www.freecurrencyconverterapi.com/api/v3/convert?q=EUR_USD&compact=y](http://www.freecurrencyconverterapi.com/api/v3/convert?q=EUR_USD&compact=y)
+[http://freecurrencyrates.com/api/action.php?f=USD&iso=EUR&v=1&s=fcr&ln=de&do=cvals](http://freecurrencyrates.com/api/action.php?f=USD&iso=EUR&v=1&s=fcr&ln=de&do=cvals)
+
 
 **Beispielablauf der App**
 
@@ -39,7 +43,8 @@ Validiere die eingegebenen Werte des Nutzers.
 
 **Hinweise**
 
-* http://www.freecurrencyconverterapi.com/api/v3/currencies
+* ~~http://www.freecurrencyconverterapi.com/api/v3/currencies~~
+* http://freecurrencyrates.com/api/action.php?do=clist&lan=de
 * Erst Zusatzaufgabe 1 lösen könnte helfen
 
 # Aufgabe 3 - Caching
