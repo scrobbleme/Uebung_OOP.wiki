@@ -15,6 +15,7 @@ Der Betrag soll mit Hilfe der Online-Api von ~~http://www.freecurrencyconvertera
 **Neue API**:
 
 http://freecurrencyrates.com
+
 Beispielaufruf:
 
 [http://freecurrencyrates.com/api/action.php?f=USD&iso=EUR&v=1&s=fcr&ln=de&do=cvals](http://freecurrencyrates.com/api/action.php?f=USD&iso=EUR&v=1&s=fcr&ln=de&do=cvals)
